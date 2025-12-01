@@ -1,0 +1,20 @@
+{
+    // 啟用 YAML 驗證
+    "yaml.validate": true,
+    // 啟用 Schema Store（給一般 YAML 用）
+    "yaml.schemaStore.enable": true,
+    // 對 eksctl ClusterConfig 啟用 JSON Schema 驗證
+    // 注意：需要你先產生 .vscode/eksctl-schema.json
+    "yaml.schemas": {
+        // 這邊用 workspace 相對路徑
+        // Windows / macOS 都吃得下
+        "./.vscode/eksctl-schema.json": [
+            "infra/cluster/**/*.yaml"
+        ]
+    },
+    // 格式化相關偏好（可依自己習慣調）
+    "[yaml]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 4
+    }
+}

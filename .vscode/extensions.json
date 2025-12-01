@@ -1,0 +1,7 @@
+{
+    "recommendations": [
+        "redhat.vscode-yaml", // YAML schema 驗證 & 完成
+        "ms-kubernetes-tools.vscode-kubernetes-tools", // k8s 語法 / yaml 智慧提示
+        "eamodio.gitlens" // 看 git 變更（選配，但實務上超常用）
+    ]
+}
